@@ -1,0 +1,16 @@
+temperature,humidity,rainfall,wind_speed,risk
+38,30,5,12,Low
+40,25,2,15,Low
+36,60,40,18,Medium
+34,75,80,22,High
+30,90,120,25,High
+32,85,100,20,High
+37,50,25,15,Medium
+39,35,10,13,Low
+31,88,110,23,High
+35,70,60,19,Medium
+33,80,90,21,High
+41,20,0,10,Low
+29,95,130,30,High
+36,55,35,17,Medium
+38,40,15,14,Low
